@@ -44,10 +44,7 @@
 
 ## 📚 Topic Index
 
-| Topic | Problems |
-| --- | ---: |
-| [Math](topics/Math.md) | 3 |
-| [String](topics/String.md) | 1 |
+_No topic data yet._
 
 ## 💻 Languages
 

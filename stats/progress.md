@@ -45,10 +45,7 @@
 
 ## 📚 Topic Distribution
 
-| Topic | Problems |
-| --- | ---: |
-| Math | 3 |
-| String | 1 |
+_No data yet._
 
 ---
 

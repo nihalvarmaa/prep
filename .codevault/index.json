@@ -12,9 +12,7 @@
         "url": "https://www.hackerrank.com/challenges/python-arithmetic-operators/problem?isFullScreen=true",
         "solvedAt": "2026-11-30T03:25:32.000Z",
         "patterns": [],
-        "topics": [
-          "Math"
-        ],
+        "topics": [],
         "tags": [
           "Math"
         ]
@@ -32,9 +30,7 @@
         "url": "https://www.hackerrank.com/domains/python?badge_type=python&filters%5Bstatus%5D%5B%5D=solved",
         "solvedAt": "2026-11-30T03:27:11.000Z",
         "patterns": [],
-        "topics": [
-          "Math"
-        ],
+        "topics": [],
         "tags": [
           "Math"
         ]
@@ -54,9 +50,7 @@
         "patterns": [
           "Sorting"
         ],
-        "topics": [
-          "Math"
-        ],
+        "topics": [],
         "tags": [
           "Sorting",
           "Math"
@@ -75,9 +69,7 @@
         "url": "https://www.hackerrank.com/challenges/swap-case/problem?isFullScreen=true",
         "solvedAt": "2026-11-30T03:29:59.000Z",
         "patterns": [],
-        "topics": [
-          "String"
-        ],
+        "topics": [],
         "tags": [
           "String"
         ]
