@@ -22,26 +22,47 @@
       "solvedAt": "2026-11-30T03:25:32.000Z"
     },
     {
-      "path": "HackerRank/Python/Easy/Print-Function/Solution.py",
+      "path": "HackerRank/Python/Easy/Python-If-Else/Solution.py",
       "metadata": {
         "platform": "HackerRank",
-        "title": "Print Function",
-        "slug": "python-print",
+        "title": "Python If-Else",
+        "slug": "py-if-else",
         "difficulty": "Easy",
         "language": "Python",
-        "url": "https://www.hackerrank.com/challenges/python-print/problem?isFullScreen=true",
-        "solvedAt": "2026-11-30T03:27:59.000Z",
+        "url": "https://www.hackerrank.com/domains/python?badge_type=python&filters%5Bstatus%5D%5B%5D=solved",
+        "solvedAt": "2026-11-30T03:27:11.000Z",
         "patterns": [],
         "topics": [
-          "String",
           "Math"
         ],
         "tags": [
-          "String",
           "Math"
         ]
       },
-      "solvedAt": "2026-11-30T03:27:59.000Z"
+      "solvedAt": "2026-11-30T03:27:11.000Z"
+    },
+    {
+      "path": "HackerRank/Python/Easy/Nested-Lists/Solution.py",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Nested Lists",
+        "slug": "nested-list",
+        "difficulty": "Easy",
+        "language": "Python",
+        "url": "https://www.hackerrank.com/domains/python?badge_type=python&filters%5Bstatus%5D%5B%5D=solved",
+        "solvedAt": "2026-11-30T03:28:54.000Z",
+        "patterns": [
+          "Sorting"
+        ],
+        "topics": [
+          "Math"
+        ],
+        "tags": [
+          "Sorting",
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-11-30T03:28:54.000Z"
     }
   ]
 }
