@@ -63,6 +63,26 @@
         ]
       },
       "solvedAt": "2026-11-30T03:28:54.000Z"
+    },
+    {
+      "path": "HackerRank/Python/Easy/sWAP-cASE/Solution.py",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "sWAP cASE",
+        "slug": "swap-case",
+        "difficulty": "Easy",
+        "language": "Python",
+        "url": "https://www.hackerrank.com/challenges/swap-case/problem?isFullScreen=true",
+        "solvedAt": "2026-11-30T03:29:59.000Z",
+        "patterns": [],
+        "topics": [
+          "String"
+        ],
+        "tags": [
+          "String"
+        ]
+      },
+      "solvedAt": "2026-11-30T03:29:59.000Z"
     }
   ]
 }

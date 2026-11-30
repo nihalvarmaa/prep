@@ -1,6 +1,6 @@
 # 📚 All Coding Problems
 
-> **3** problems solved across all supported platforms.
+> **4** problems solved across all supported platforms.
 
 [⬅ Back to Portfolio README](../README.md)
 
@@ -13,6 +13,7 @@
 | Arithmetic Operators | Easy | Math | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Arithmetic-Operators/README.md) |
 | Nested Lists | Easy | Sorting, Math | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Nested-Lists/README.md) |
 | Python If-Else | Easy | Math | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Python-If-Else/README.md) |
+| sWAP cASE | Easy | String | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/sWAP-cASE/README.md) |
 
 ---
 

@@ -8,7 +8,7 @@
 
 | Problem | Difficulty | Primary Tags | Language | Platform | Solution |
 | --- | --- | --- | --- | --- | --- |
-| Print Function | Easy | String, Math | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Print-Function/README.md) |
+| sWAP cASE | Easy | String | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/sWAP-cASE/README.md) |
 
 ---
 

@@ -10,9 +10,9 @@
 
 | Metric | Count | Percentage |
 | --- | ---: | ---: |
-| 🏆 Total Solved | 3 | 100% |
+| 🏆 Total Solved | 4 | 100% |
 | 🔵 Basic | 0 | 0% |
-| 🟢 Easy | 3 | 100% |
+| 🟢 Easy | 4 | 100% |
 | 🟠 Medium | 0 | 0% |
 | 🔴 Hard | 0 | 0% |
 
@@ -20,22 +20,22 @@
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/3 |
-| 🟢 Easy | ████████████████████ 100% | 3/3 |
-| 🟠 Medium | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/3 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/3 |
+| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/4 |
+| 🟢 Easy | ████████████████████ 100% | 4/4 |
+| 🟠 Medium | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/4 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/4 |
 
 ## 🌐 Platform Distribution
 
 | Platform | Problems |
 | --- | ---: |
-| HackerRank | 3 |
+| HackerRank | 4 |
 
 ## 💻 Language Distribution
 
 | Language | Problems |
 | --- | ---: |
-| Python | 3 |
+| Python | 4 |
 
 ## 🧩 Pattern Distribution
 
@@ -48,6 +48,7 @@
 | Topic | Problems |
 | --- | ---: |
 | Math | 3 |
+| String | 1 |
 
 ---
 

@@ -2,7 +2,7 @@
 
 > Automatically organized, analyzed, and updated by **CodeSyncVault**.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-3-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-0-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-3-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-0-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-4-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-0-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-4-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-0-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
 
 ---
 
@@ -17,9 +17,9 @@
 
 | Metric | Count |
 | --- | ---: |
-| 🏆 Total Solved | 3 |
+| 🏆 Total Solved | 4 |
 | 🔵 Basic | 0 |
-| 🟢 Easy | 3 |
+| 🟢 Easy | 4 |
 | 🟠 Medium | 0 |
 | 🔴 Hard | 0 |
 
@@ -27,10 +27,10 @@
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/3 |
-| 🟢 Easy | ████████████████████ 100% | 3/3 |
-| 🟠 Medium | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/3 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/3 |
+| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/4 |
+| 🟢 Easy | ████████████████████ 100% | 4/4 |
+| 🟠 Medium | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/4 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/4 |
 
 ## 🔥 Coding Activity
 
@@ -47,23 +47,25 @@
 | Topic | Problems |
 | --- | ---: |
 | [Math](topics/Math.md) | 3 |
+| [String](topics/String.md) | 1 |
 
 ## 💻 Languages
 
 | Language | Problems |
 | --- | ---: |
-| Python | 3 |
+| Python | 4 |
 
 ## 🌐 Platforms
 
 | Platform | Problems |
 | --- | ---: |
-| HackerRank | 3 |
+| HackerRank | 4 |
 
 ## 🕒 Recently Solved
 
 | Problem | Difficulty | Language | Platform | Date |
 | --- | --- | --- | --- | --- |
+| [sWAP cASE](HackerRank/Python/Easy/sWAP-cASE/README.md) | Easy | Python | HackerRank | 2026-11-30 |
 | [Nested Lists](HackerRank/Python/Easy/Nested-Lists/README.md) | Easy | Python | HackerRank | 2026-11-30 |
 | [Python If-Else](HackerRank/Python/Easy/Python-If-Else/README.md) | Easy | Python | HackerRank | 2026-11-30 |
 | [Arithmetic Operators](HackerRank/Python/Easy/Arithmetic-Operators/README.md) | Easy | Python | HackerRank | 2026-11-30 |
