@@ -46,6 +46,7 @@ _No data yet._
 | Topic | Problems |
 | --- | ---: |
 | Math | 2 |
+| String | 1 |
 
 ---
 

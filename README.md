@@ -45,6 +45,7 @@ _No pattern data yet._
 | Topic | Problems |
 | --- | ---: |
 | [Math](topics/Math.md) | 2 |
+| [String](topics/String.md) | 1 |
 
 ## 💻 Languages
 
@@ -62,7 +63,7 @@ _No pattern data yet._
 
 | Problem | Difficulty | Language | Platform | Date |
 | --- | --- | --- | --- | --- |
-| [Python If-Else](HackerRank/Python/Easy/Python-If-Else/README.md) | Easy | Python | HackerRank | 2026-11-30 |
+| [Print Function](HackerRank/Python/Easy/Print-Function/README.md) | Easy | Python | HackerRank | 2026-11-30 |
 | [Arithmetic Operators](HackerRank/Python/Easy/Arithmetic-Operators/README.md) | Easy | Python | HackerRank | 2026-11-30 |
 
 ## 📚 Solution Documentation
