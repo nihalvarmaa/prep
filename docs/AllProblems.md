@@ -1,6 +1,6 @@
 # 📚 All Coding Problems
 
-> **1** problems solved across all supported platforms.
+> **2** problems solved across all supported platforms.
 
 [⬅ Back to Portfolio README](../README.md)
 
@@ -11,6 +11,7 @@
 | Problem | Difficulty | Primary Tags | Language | Platform | Solution |
 | --- | --- | --- | --- | --- | --- |
 | Arithmetic Operators | Easy | Math | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Arithmetic-Operators/README.md) |
+| Python If-Else | Easy | Math | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Python-If-Else/README.md) |
 
 ---
 

@@ -20,6 +20,26 @@
         ]
       },
       "solvedAt": "2026-11-30T03:25:32.000Z"
+    },
+    {
+      "path": "HackerRank/Python/Easy/Python-If-Else/Solution.py",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Python If-Else",
+        "slug": "py-if-else",
+        "difficulty": "Easy",
+        "language": "Python",
+        "url": "https://www.hackerrank.com/domains/python?badge_type=python&filters%5Bstatus%5D%5B%5D=solved",
+        "solvedAt": "2026-11-30T03:27:11.000Z",
+        "patterns": [],
+        "topics": [
+          "Math"
+        ],
+        "tags": [
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-11-30T03:27:11.000Z"
     }
   ]
 }
