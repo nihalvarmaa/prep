@@ -146,6 +146,26 @@
         ]
       },
       "solvedAt": "2026-12-04T18:44:29.000Z"
+    },
+    {
+      "path": "HackerRank/Python/Easy/Text-Wrap/Solution.py",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Text Wrap",
+        "slug": "text-wrap",
+        "difficulty": "Easy",
+        "language": "Python",
+        "url": "https://www.hackerrank.com/challenges/text-wrap/problem?isFullScreen=true",
+        "solvedAt": "2026-12-04T19:00:56.000Z",
+        "patterns": [],
+        "topics": [
+          "String"
+        ],
+        "tags": [
+          "String"
+        ]
+      },
+      "solvedAt": "2026-12-04T19:00:56.000Z"
     }
   ]
 }

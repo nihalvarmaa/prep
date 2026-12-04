@@ -1,6 +1,6 @@
 # 🟢 Easy Problems
 
-**Total Problems Solved:** 7
+**Total Problems Solved:** 8
 
 [⬅ Back to Portfolio README](../README.md) | [📚 All Problems](AllProblems.md) | [📈 Statistics](../stats/progress.md)
 
@@ -15,6 +15,7 @@
 | Nested Lists | Easy | Sorting, Math | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Nested-Lists/README.md) |
 | Python If-Else | Easy | Math | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Python-If-Else/README.md) |
 | sWAP cASE | Easy | String | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/sWAP-cASE/README.md) |
+| Text Wrap | Easy | String | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Text-Wrap/README.md) |
 
 ---
 

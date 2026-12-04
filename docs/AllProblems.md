@@ -1,6 +1,6 @@
 # 📚 All Coding Problems
 
-> **7** problems solved across all supported platforms.
+> **8** problems solved across all supported platforms.
 
 [⬅ Back to Portfolio README](../README.md)
 
@@ -17,6 +17,7 @@
 | Nested Lists | Easy | Sorting, Math | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Nested-Lists/README.md) |
 | Python If-Else | Easy | Math | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Python-If-Else/README.md) |
 | sWAP cASE | Easy | String | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/sWAP-cASE/README.md) |
+| Text Wrap | Easy | String | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Text-Wrap/README.md) |
 
 ---
 
