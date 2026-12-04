@@ -75,6 +75,28 @@
         ]
       },
       "solvedAt": "2026-11-30T03:29:59.000Z"
+    },
+    {
+      "path": "HackerRank/Python/Easy/Mutations/Solution.py",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Mutations",
+        "slug": "python-mutations",
+        "difficulty": "Easy",
+        "language": "Python",
+        "url": "https://www.hackerrank.com/challenges/python-mutations/problem?isFullScreen=true",
+        "solvedAt": "2026-12-04T06:39:49.000Z",
+        "patterns": [],
+        "topics": [
+          "String",
+          "Math"
+        ],
+        "tags": [
+          "String",
+          "Math"
+        ]
+      },
+      "solvedAt": "2026-12-04T06:39:49.000Z"
     }
   ]
 }

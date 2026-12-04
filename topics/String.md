@@ -8,7 +8,7 @@
 
 | Problem | Difficulty | Primary Tags | Language | Platform | Solution |
 | --- | --- | --- | --- | --- | --- |
-| sWAP cASE | Easy | String | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/sWAP-cASE/README.md) |
+| Mutations | Easy | String, Math | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Mutations/README.md) |
 
 ---
 
