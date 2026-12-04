@@ -97,6 +97,35 @@
         ]
       },
       "solvedAt": "2026-12-04T06:39:49.000Z"
+    },
+    {
+      "path": "HackerRank/Python/Easy/Find-a-string/Solution.py",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Find a string",
+        "slug": "find-a-string",
+        "difficulty": "Easy",
+        "language": "Python",
+        "url": "https://www.hackerrank.com/challenges/find-a-string/problem?isFullScreen=true",
+        "solvedAt": "2026-12-04T08:02:12.000Z",
+        "patterns": [
+          "Sliding Window"
+        ],
+        "topics": [
+          "String",
+          "Tree",
+          "Math"
+        ],
+        "tags": [
+          "Sliding Window",
+          "String",
+          "Tree",
+          "Math",
+          "Substring"
+        ],
+        "timeComplexity": "O(n)"
+      },
+      "solvedAt": "2026-12-04T08:02:12.000Z"
     }
   ]
 }

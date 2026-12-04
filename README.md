@@ -2,7 +2,7 @@
 
 > Automatically organized, analyzed, and updated by **CodeSyncVault**.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-5-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-0-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-5-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-0-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-6-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-0-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-6-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-0-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
 
 ---
 
@@ -17,9 +17,9 @@
 
 | Metric | Count |
 | --- | ---: |
-| 🏆 Total Solved | 5 |
+| 🏆 Total Solved | 6 |
 | 🔵 Basic | 0 |
-| 🟢 Easy | 5 |
+| 🟢 Easy | 6 |
 | 🟠 Medium | 0 |
 | 🔴 Hard | 0 |
 
@@ -27,10 +27,10 @@
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/5 |
-| 🟢 Easy | ████████████████████ 100% | 5/5 |
-| 🟠 Medium | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/5 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/5 |
+| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/6 |
+| 🟢 Easy | ████████████████████ 100% | 6/6 |
+| 🟠 Medium | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/6 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/6 |
 
 ## 🔥 Coding Activity
 
@@ -40,31 +40,34 @@
 
 | Pattern | Problems |
 | --- | ---: |
+| [Sliding Window](patterns/Sliding%20Window.md) | 1 |
 | [Sorting](patterns/Sorting.md) | 1 |
 
 ## 📚 Topic Index
 
 | Topic | Problems |
 | --- | ---: |
-| [Math](topics/Math.md) | 1 |
-| [String](topics/String.md) | 1 |
+| [Math](topics/Math.md) | 2 |
+| [String](topics/String.md) | 2 |
+| [Tree](topics/Tree.md) | 1 |
 
 ## 💻 Languages
 
 | Language | Problems |
 | --- | ---: |
-| Python | 5 |
+| Python | 6 |
 
 ## 🌐 Platforms
 
 | Platform | Problems |
 | --- | ---: |
-| HackerRank | 5 |
+| HackerRank | 6 |
 
 ## 🕒 Recently Solved
 
 | Problem | Difficulty | Language | Platform | Date |
 | --- | --- | --- | --- | --- |
+| [Find a string](HackerRank/Python/Easy/Find-a-string/README.md) | Easy | Python | HackerRank | 2026-12-04 |
 | [Mutations](HackerRank/Python/Easy/Mutations/README.md) | Easy | Python | HackerRank | 2026-12-04 |
 | [sWAP cASE](HackerRank/Python/Easy/sWAP-cASE/README.md) | Easy | Python | HackerRank | 2026-11-30 |
 | [Nested Lists](HackerRank/Python/Easy/Nested-Lists/README.md) | Easy | Python | HackerRank | 2026-11-30 |
