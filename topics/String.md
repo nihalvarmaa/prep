@@ -1,6 +1,6 @@
 # String
 
-> 2 problems classified under this topic.
+> 3 problems classified under this topic.
 
 [← Back to README](../README.md) · [All Problems](../docs/AllProblems.md)
 
@@ -10,6 +10,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Mutations | Easy | String, Math | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Mutations/README.md) |
 | Find a string | Easy | Sliding Window, String, Tree, Math, Substring | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Find-a-string/README.md) |
+| Capitalize! | Easy | String | Python | HackerRank | [View Solution](../HackerRank/Python/Easy/Capitalize!/README.md) |
 
 ---
 
